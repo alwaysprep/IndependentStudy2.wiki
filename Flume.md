@@ -3,11 +3,11 @@ Machines
   - SrvT2C2Work02
   - SrvT2C2Work03
 
-Sources Directory
-  - /root/flume/data/input
-
 Conf Files
   - /root/flume/conf
+
+Sources Directory
+  - /root/flume/data/input
 
 Sinks
   - hdfs  => file  (/flume/data/raw)

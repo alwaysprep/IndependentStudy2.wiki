@@ -8,3 +8,7 @@ Sources Directory
 
 Conf Files
   - /root/flume/conf
+
+Sinks
+  - hdfs  => file  (/flume/data/raw)
+  - kafka => topic (test)

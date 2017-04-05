@@ -1,0 +1,1 @@
+spark-submit --class edu.sehir.testo.stream.TestAnalysisStreamWithKafka --master yarn ./testo-stream-1.0-SNAPSHOT-jar-with-dependencies.jar

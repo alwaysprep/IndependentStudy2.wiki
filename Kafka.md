@@ -1,8 +1,8 @@
 #  Machines
-SrvT2C2Master
-SrvT2C2Work01
-SrvT2C2Work02
-SrvT2C2Work03
+- SrvT2C2Master
+- SrvT2C2Work01
+- SrvT2C2Work02
+- SrvT2C2Work03
 
 #  Commands
 cd /opt/kafka

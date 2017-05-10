@@ -4,11 +4,9 @@ Machines
   - SrvT2C2Work03
 
 Conf Files
-  - /root/flume/conf
+  - /root/IndependentStudy2/flume/conf/hdfs/collector-service.properties
+  - /root/IndependentStudy2/flume/conf/hdfs/feedback-service.properties
 
-Sources Directory
+Directories
   - /root/flume/data/input
-
-Sinks
-  - hdfs  => file  (/flume/data/raw)
-  - kafka => topic (test)
+  - /root/flume/data/feedback
